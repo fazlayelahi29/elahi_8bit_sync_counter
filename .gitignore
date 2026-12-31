@@ -1,0 +1,17 @@
+# Build, LibreLane, and simulation intermediates
+runs/
+sim/
+*.vvp
+*.vcd
+*.fst
+*.raw
+*.fsdb
+*.shm
+*.trn
+*.wdb
+*.log
+*.bak
+*.swp
+*.swo
+*~
+klayout.log
